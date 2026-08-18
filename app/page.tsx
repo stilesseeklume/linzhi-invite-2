@@ -309,7 +309,7 @@ export default function Home() {
         {step === 3 && (
           <div className="screen story-screen form-screen chapter-screen">
             <figure className="scene-banner calendar-banner"><img src="/scene-calendar.webp" alt="林芝同学抱着日历的插画" /><figcaption>第一关 · 给快乐留个空</figcaption></figure>
-            <h1>挑一个不赶时间的晚上</h1>
+            <h1>挑一个不赶时间</h1>
             <p className="subtitle">选好之后，会盖上一枚日期章。</p>
             <div className="field-stack v2-fields">
               <label><span>日期 DATE</span><input type="date" min={defaults.today} value={date} onChange={(event) => { setDate(event.target.value); setScheduleDelegated(false); }} /></label>
