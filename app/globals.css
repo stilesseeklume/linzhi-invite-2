@@ -144,9 +144,9 @@ h1 { margin: 18px 0 12px; color: var(--ink); font-size: clamp(30px, 8vw, 38px); 
 .summary-v2 { margin-top: 15px; background: #fff7f0; border: 1px solid rgba(159,49,92,.13); }.summary-v2 div { min-height: 52px; }.secondary-share { width: 100%; height: 52px; margin-top: 10px; display: flex; align-items: center; justify-content: center; gap: 8px; border: 1px solid rgba(159,49,92,.3); border-radius: 999px; color: var(--green); background: #fff8fa; cursor: pointer; font-size: 12px; font-weight: 850; }.secondary-share:active { transform: scale(.98); }
 
 @media (max-width: 520px) {
-  .story-shell { padding: 0; }.story-card { box-shadow: none; }.story-topbar { height: 90px; }.story-screen { min-height: calc(100svh - 90px); padding: 18px 16px 26px; }.hero-scene { height: min(370px, 48svh); }.chapter-screen { padding-inline: 13px; }.final-scene img { height: 315px; }
+  .story-shell { padding: 0; }.story-card { box-shadow: none; }.story-topbar { height: 90px; }.story-screen { min-height: calc(100svh - 90px); padding: 18px 16px 26px; }.hero-scene { height: min(370px, 48svh); }.chapter-screen { padding-inline: 13px; }.scene-banner img { height: min(520px, calc((100vw - 26px) * 1.45)); object-fit: cover; object-position: center 65%; }.final-scene img { height: 315px; }
 }
 
 @media (max-height: 760px) {
-  .story-topbar { height: 82px; padding-block: 8px; }.story-screen { min-height: calc(100svh - 82px); }.hero-scene { height: 300px; }.quest-arena { height: 155px; }.quest-arena .initial-buttons { top: 42px; }.scene-banner img { height: min(560px, 70svh); }.sticker-award { width: 165px; height: 165px; }.sticker-award span { font-size: 54px; }.final-scene img { height: 260px; }
+  .story-topbar { height: 82px; padding-block: 8px; }.story-screen { min-height: calc(100svh - 82px); }.hero-scene { height: 300px; }.quest-arena { height: 155px; }.quest-arena .initial-buttons { top: 42px; }.scene-banner img { height: min(520px, calc((100vw - 26px) * 1.45)); object-fit: cover; object-position: center 65%; }.sticker-award { width: 165px; height: 165px; }.sticker-award span { font-size: 54px; }.final-scene img { height: 260px; }
 }
